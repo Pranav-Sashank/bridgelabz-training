@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class AbundantNumber {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        int number = input.nextInt();
+
+        long sum = 0;
+        for (int i = 1; i < number; i++) {
+            if (number % i == 0) {
+                sum += i;
+            }
+        }
+        System.out.println(number > 0 && sum > number ? "Abundant Number" : "Not an Abundant Number");
+    }
+}
