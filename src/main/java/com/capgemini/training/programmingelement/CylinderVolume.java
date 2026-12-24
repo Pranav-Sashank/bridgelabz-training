@@ -1,5 +1,3 @@
-package com.capgemini.training.programmingelement;
-
 import java.util.Scanner;
 
 public class CylinderVolume {
